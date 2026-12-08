@@ -2,7 +2,7 @@
 Disciplina  : Algortimo e Estrutura de Dados 2026S1
 Nome        : Leonardo Rafael dos Santos Faria
 Linguagem   : C
-Problema    : https://judge.beecrowd.com/pt/problems/view/1182
+Problema    : https://judge.beecrowd.com/pt/problems/view/1082
 Data        : 07/12/2026
 Objetivo    : fazer entrada de grafo sair com relações entre elementos quantas ligações
 Dificuldade : Tive dificuldade em entender como aplicar um grafo e epxlora-lo para verificar suas relações
